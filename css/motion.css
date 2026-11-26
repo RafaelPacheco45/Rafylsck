@@ -240,3 +240,18 @@ html.motion-ready .reveal-item.is-waiting { opacity: 0; transform: translateY(24
 
 
 .copy-status { font-size: 11px; color: #bbb; }
+
+/* Draw link arrows on mobile instead of relying on the OS emoji font. */
+.link-arrow > i { font-style: inherit; }
+.link-arrow > svg { display: none; }
+@media (max-width: 720px) {
+  .link-arrow {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+    vertical-align: -2px;
+  }
+  .link-arrow > i { display: none; }
+  .link-arrow > svg { display: block; width: 100%; height: 100%; }
+}
